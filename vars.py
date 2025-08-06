@@ -11,7 +11,7 @@ comp = {
 palette = {
     'dark_blue': "#2E86AB",
     'light_blue': "#81ACBF", 
-    'grey': "#CCCCCC",
+    'grey': "#C0C0C0",
     'light_gray': '#D6D3CC',
     'cream': '#FFEFD3',
     'peach': '#FFDAB7',
