@@ -27,16 +27,20 @@ ________________________________________________________________________________
 ### Artists with High Revenue Potential Songs
 Now that the optimal revenue generating companies were identified, we can move on to finding artists that have achieved success on low rvenue platforms but are yet to achieve that success on high revenue platforms. This is done by finding an artist's song's TikTok views and Shazams and dividing both respectively by their Spotify streams. 
 <img width="14280" height="7080" alt="image" src="https://github.com/user-attachments/assets/21ebb0c0-cb6b-4a65-bf31-cd8df5296989" />
-The left-most graph presents the top ten artists who have had the most success on TikTok compared to Spotify. This may imply that these artists are up and coming with younger people. This could mean that signing them could pay dividends. The graph to the right has the same analysis but with how many times an artist's song has been shazamed instead of viewed on TikTok. This relastionship
+The left-most graph presents the top ten artists who have had the most success on TikTok compared to Spotify. This may imply that these artists are up and coming with younger people. This could mean that signing them could pay dividends. The graph to the right, similarly, shows the number of times an artist's song has been Shazamed divided by the number of spotify streams. Since people generally Shazam a song they find noteworthy, it is assumed that songs that have not found traction on spotify but perform comparatively well on Shazam have great potential.
 
 
 _______________________________________________________________________________________________________________________________________________________
 ### Predicted Revenue by Artist
+Having compiled a list of artists that have done comparatively well on TikTok and Shazam, the potential revenue from these artists are modeled by using the average ratio of Shazam and TikTok to all other variables. The real values of those variables are then subtracted from the predicted values of those variuables to remove double counting. Then, the variables that are used for revenue generation are multipplied by their payout. 
 <img width="14688" height="7716" alt="image" src="https://github.com/user-attachments/assets/03420af3-e44c-41fd-a2dc-63dd23cbe846" />
+The results show the artists that have the greatest profit potential according to the model as of the end of 2024. A longer list of these high revenue potential artist is available and can be used by a team to prioritize which artists to attempt to sign.
 
 _______________________________________________________________________________________________________________________________________________________
 
 ### Extra Consideration
+An interesting addition from the data is that songs released in January tend to get more plays. It may be wise for our label to release in January!
+
 <img width="14280" height="7079" alt="image" src="https://github.com/user-attachments/assets/3ff97257-0335-4a32-b5da-eebdd6395b9e" />
 
 _______________________________________________________________________________________________________________________________________________________
