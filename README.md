@@ -3,7 +3,7 @@
 ### Project created by Jack Dawson, Rodrigo Cuadra, and Sebastian Steen on August 4, 2025.
 
 ## Background
-During the summer bootcamp for the MSDS program at USF, we were asked to analyze a datset as an entity of our choice using the kaggle data set [Most Streamed Spotify Songs 2024](https://www.kaggle.com/datasets/nelgiriyewithana/most-streamed-spotify-songs-2024/data). After looking at the data, we concluded it would be interesting to analyze the dataset as a small record label. Being a small record label, the aspiration of signing artists who are already  popular may be difficult to sign as they are likely to have a more favorable contract with major labels.
+During the summer bootcamp for the MSDS program at USF, we were asked to analyze a datset as an entity of our choice using data from kaggle: [Most Streamed Spotify Songs 2024](https://www.kaggle.com/datasets/nelgiriyewithana/most-streamed-spotify-songs-2024/data). After looking at the data, we concluded it would be interesting to analyze the dataset as a small record label. Being a small record label, the aspiration of signing artists who are already  popular may be difficult to sign as they are likely to have a more favorable contract with major labels.
 Assuming no inovation or advantage that can help compete with major labels, it was decided that finding artists that have high revenue potential but are currently generating little revevenue to attempt to sign. It may be implied that those artists have the highest revenue potential and do not have a label or a good label to promote their music in a way that maximmizes their revenue potential. Thus we tried to answer the question, by the end of 2024 which artists performed disproportionatily well on low revenue platforms?
 
 ### Data
