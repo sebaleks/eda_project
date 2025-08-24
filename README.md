@@ -10,3 +10,4 @@ Assuming no inovation or advantage that can help compete with major labels, it w
 As previously mentioned, the data is sourced from Kaggle. In this data, a list of the most popular songs from 2024 are compiled. 
 They are given a score that presumably is calculated from all the other variables in the dataset which includes artist name, album name, song name, release date, streams/plays/views/spins, likes, playlist counts, and playlist reach on different kinds of platforms. Since there is no evidence that the score calculated in the dataset is used for any award ceremonies, it was not used to find high revenue potential artists. While all other variables were considered, the variables that could predict revenue was revenue were focused on.
 
+<img width="11786" height="7005" alt="image" src="https://github.com/user-attachments/assets/b53fa76e-f1bc-4056-9515-089619d4febb" />
